@@ -1,8 +1,8 @@
-* Home
-* Installation
-* Controls
+* [Home](https://github.com/deuteronomy-works/soloman.Controls/wiki)
+* [Installation]()
+* [Controls](https://github.com/deuteronomy-works/soloman.Controls/wiki/Controls)
 * * SButton
 * * SComboBox
-* Views
+* [Views](https://github.com/deuteronomy-works/soloman.Controls/wiki/Views)
 * * STabView
 * Build
