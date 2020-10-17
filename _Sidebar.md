@@ -1,5 +1,5 @@
 * [Home](https://github.com/deuteronomy-works/soloman.Controls/wiki)
-* [Installation]()
+* [Installation](https://github.com/deuteronomy-works/soloman.Controls/wiki/installation)
 * [Controls](https://github.com/deuteronomy-works/soloman.Controls/wiki/Controls)
 * * SButton
 * * SComboBox
