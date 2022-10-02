@@ -1,30 +1,10 @@
 Welcome to the soloman.Controls wiki!
 
+# Installation
+ - [Read more](https://github.com/deuteronomy-works/soloman.Controls/wiki/installation)
+
 # Controls
+ - [Read more](https://github.com/deuteronomy-works/soloman.Controls/wiki/controls)
 
-
-## SButton
-
-### background
-* color - background color of the button
-* hoverColor - background color when button is hovered
-* pressedColor - background color when button is pressed
-* radius: int - radius of the border of the background
-* borderColor: color - color of the border
-* borderWidth: int - size of the border
-
-### text
-
-* textColor - color of the text
-* textHoverColor - color when text is hovered
-* textPressedColor - color when text is pressed
-
-### Example
-```qml
-SButton {
-    text: "Click Me"
-    color: "dodgerblue"
-    textColor: "white"
-    radius: 3
-}
-```
+# Views
+ - [Read more](https://github.com/deuteronomy-works/soloman.Controls/wiki/views)
