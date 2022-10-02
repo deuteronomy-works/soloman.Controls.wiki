@@ -16,3 +16,13 @@
 * textColor - color of the text
 * textHoverColor - color when text is hovered
 * textPressedColor - color when text is pressed
+
+### Example
+```qml
+SButton {
+    text: "Click Me"
+    color: "dodgerblue"
+    textColor: "white"
+    radius: 3
+}
+```
