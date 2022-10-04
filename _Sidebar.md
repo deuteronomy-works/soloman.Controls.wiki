@@ -3,6 +3,8 @@
 * [Controls](https://github.com/deuteronomy-works/soloman.Controls/wiki/controls)
 * * SButton
 * * SComboBox
+* * SCheckBox
+* * SCheckDelegate
 * [Views](https://github.com/deuteronomy-works/soloman.Controls/wiki/views)
 * * STabView
 * [Build](https://github.com/deuteronomy-works/soloman.Controls/wiki/build)
