@@ -5,6 +5,7 @@
 * * SComboBox
 * * SCheckBox
 * * SCheckDelegate
+* * SDatePicker
 * [Views](https://github.com/deuteronomy-works/soloman.Controls/wiki/views)
 * * STabView
 * [Build](https://github.com/deuteronomy-works/soloman.Controls/wiki/build)
