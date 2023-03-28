@@ -8,4 +8,6 @@
 * * SDatePicker
 * [Views](https://github.com/deuteronomy-works/soloman.Controls/wiki/views)
 * * STabView
+* [General](https://github.com/deuteronomy-works/soloman.Controls/wiki/general)
+* * SProperties
 * [Build](https://github.com/deuteronomy-works/soloman.Controls/wiki/build)
