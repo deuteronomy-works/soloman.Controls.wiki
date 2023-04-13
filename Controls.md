@@ -26,3 +26,22 @@ SButton {
     radius: 3
 }
 ```
+
+## SDatePicker
+Gives a selectable date
+
+### Value
+`selectedDate`
+
+```qml
+SDatePicker {
+    id: datePicker
+}
+
+SButton {
+    onClicked: {
+        print(datePicker.selectedDate)
+    }
+}
+
+```
